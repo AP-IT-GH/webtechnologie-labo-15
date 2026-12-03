@@ -7,7 +7,7 @@ webtechnologie/
 ├─ labo-01/
 │  ├─ oefening-01/
 │  │  ├─ index.html
-│  │  ├─ images/
+│  │  ├─ assets/
 │  │  │  ├─ image-1.jpg 
 │  │  │  └─ image-n.jpg 
 │  │  ├─ css/
