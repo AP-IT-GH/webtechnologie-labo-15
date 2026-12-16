@@ -8,14 +8,13 @@ webtechnologie/
 │  ├─ oefening-01/
 │  │  ├─ index.html
 │  │  ├─ assets/
-│  │  │  ├─ image-1.jpg 
-│  │  │  └─ image-n.jpg 
+│  │  │  ├─ images/
+│  │  │  │  └─ image-1.jpg
+│  │  │  └─ json/
+│  │  │     └─ datafile-1.json
 │  │  ├─ css/
 │  │  │   ├─ normalize.css
 │  │  │   └─ style.css
-│  │  ├─ data/
-│  │  │   ├─ datafile-1.json
-│  │  │   └─ datafile-2.json
 │  │  └─ js/
 │  │     └─ script.js
 │  ├─ oefening-02/
